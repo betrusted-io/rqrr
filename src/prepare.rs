@@ -242,14 +242,14 @@ where
                 grid_location.c.map(0.0, 0.0),
                 grid_location
                     .c
-                    .map(grid_location.grid_size as f64 + 1.0, 0.0),
+                    .map(grid_location.grid_size as f32 + 1.0, 0.0),
                 grid_location.c.map(
-                    grid_location.grid_size as f64 + 1.0,
-                    grid_location.grid_size as f64 + 1.0,
+                    grid_location.grid_size as f32 + 1.0,
+                    grid_location.grid_size as f32 + 1.0,
                 ),
                 grid_location
                     .c
-                    .map(0.0, grid_location.grid_size as f64 + 1.0),
+                    .map(0.0, grid_location.grid_size as f32 + 1.0),
             ];
             let grid = grid_location.into_grid_image(self);
             res.push(crate::Grid { grid, bounds });
